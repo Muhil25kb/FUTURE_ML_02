@@ -1,7 +1,4 @@
-Nice project 👍 You already have solid content — it just needs **clean Markdown structure, consistency, and GitHub-ready formatting**.
-Here’s a **polished, correct GitHub README.md** you can directly copy-paste.
 
----
 
 # 📊 Retail Sales Forecast & Performance Dashboard
 
